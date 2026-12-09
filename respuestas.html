@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resultados</title>
+    <link rel="stylesheet" href="respuestas.css">
+</head>
+
+<body>
+    <center>
+
+        <h1>Resultados del cuestionario</h1>
+        <p>¡Mirá cómo te fue!</p>
+
+        <fieldset>
+            <legend>Resultado</legend>
+
+            <h2 id="nombre"></h2>
+
+            <h2 id="puntaje">0/10</h2>
+
+            <p id="mensaje"></p>
+        </fieldset>
+
+        <br>
+
+        <a href="cuestionario.html" class="boton">VOLVER A INTENTAR</a>
+        <a href="index.html" class="boton">VOLVER AL INICIO</a>
+
+    </center>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        const nombreIngresado = (params.get("nombre") || "Participante").trim();
+        document.getElementById("nombre").textContent = `Participante: ${nombreIngresado}`;
+
+        const respuestasCorrectas = {
+            p1: "Córdoba",
+            p2: "Paulo Ezequiel Londra",
+            p3: "1998",
+            p4: "Competencias de freestyle",
+            p5: "El Quinto Escalón",
+            p6: "Relax",
+            p7: "Becky G",
+            p8: "Plan A",
+            p9: "Argentina",
+            p10: "Trap"
+        };
+
+        let puntaje = 0;
+        const totalPreguntas = Object.keys(respuestasCorrectas).length;
+
+        for (const [pregunta, respuestaCorrecta] of Object.entries(respuestasCorrectas)) {
+            const respuestaUsuario = params.get(pregunta);
+            if (respuestaUsuario === respuestaCorrecta) {
+                puntaje++;
+            }
+        }
+
+        document.getElementById("puntaje").textContent = `${puntaje}/${totalPreguntas}`;
+
+        const mensajeEl = document.getElementById("mensaje");
+        if (puntaje === 10) {
+            mensajeEl.textContent = "¡Puntaje perfecto! Sabés todo sobre Paulo Londra.";
+        } else if (puntaje >= 7) {
+            mensajeEl.textContent = "¡Muy buen desempeño! Conocés bastante de su carrera.";
+        } else if (puntaje >= 4) {
+            mensajeEl.textContent = "¡Nada mal! Todavía podés sumar unos puntos más.";
+        } else {
+            mensajeEl.textContent = "¡A practicar un poco más sobre el León!";
+        }
+    </script>
+</body>
+
+</html>

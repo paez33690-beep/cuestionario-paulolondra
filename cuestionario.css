@@ -1,0 +1,90 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100d18;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    background-color: #1b1428;
+    color: #b77aff;
+    text-align: center;
+    font-size: 32px;
+    padding: 25px;
+    margin: 0;
+    border-bottom: 3px solid #8b45d6;
+}
+
+form {
+    width: 85%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+fieldset {
+    background-color: #211a30;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: none;
+    border-left: 5px solid #974de0;
+}
+
+legend {
+    color: #c18aff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+label {
+    display: block;
+    background-color: #302542;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+label:hover {
+    background-color: #493363;
+}
+
+input[type="radio"] {
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="text"] {
+    background-color: #302542;
+    color: white;
+    border: 1px solid #873fd0;
+    border-radius: 7px;
+    padding: 10px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #873fd0;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a96af0;
+    transform: scale(1.04);
+}

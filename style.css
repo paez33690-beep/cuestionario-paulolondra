@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100d18;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #1b1428;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 3px solid #8b45d6;
+}
+
+header h1 {
+    color: #b77aff;
+    font-size: 38px;
+    margin: 10px;
+}
+
+header p {
+    color: #dddddd;
+    font-size: 17px;
+}
+
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h2 {
+    color: #c18aff;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #873fd0;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #a96af0;
+    transform: scale(1.05);
+}
+
+.portada {
+    height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.75)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Paulo_Londra.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
